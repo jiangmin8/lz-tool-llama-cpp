@@ -1,5 +1,5 @@
 # Instructions for llama.cpp
-
+编译llama.cpp必须先开启cmake -B build -DGGML_CUDA=ON在编译cmake --build build -j$(nproc)
 > [!IMPORTANT]
 > This project does **not** accept pull requests that are fully or predominantly AI-generated. AI tools may be utilized solely in an assistive capacity.
 >
